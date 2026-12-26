@@ -1,0 +1,128 @@
+
+/* DrainLauncher — properly styled frameless title bar.
+   Append this file to src/styles.css or import it from src/main.tsx. */
+
+.app-shell {
+  padding-top: 38px !important;
+  min-height: 100vh;
+}
+
+.drain-titlebar {
+  position: fixed !important;
+  z-index: 9999 !important;
+  inset: 0 0 auto 0 !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 0 0 14px !important;
+  margin: 0 !important;
+  background: #20231f !important;
+  color: #e8e9e3 !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255,255,255,.075) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12) !important;
+  box-sizing: border-box !important;
+  user-select: none !important;
+  -webkit-app-region: drag !important;
+}
+
+.titlebar-brand {
+  height: 100% !important;
+  min-width: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  -webkit-app-region: drag !important;
+}
+
+.titlebar-mark {
+  width: 21px !important;
+  height: 21px !important;
+  flex: 0 0 21px !important;
+  display: grid !important;
+  place-items: center !important;
+  border-radius: 6px !important;
+  background: #53634d !important;
+  color: #e3eadc !important;
+}
+
+.titlebar-brand > span {
+  display: inline-block !important;
+  color: #eceee8 !important;
+  font-family: "DM Sans", system-ui, sans-serif !important;
+  font-size: 11px !important;
+  line-height: 1 !important;
+  font-weight: 700 !important;
+  letter-spacing: .1px !important;
+}
+
+.titlebar-separator {
+  display: block !important;
+  width: 1px !important;
+  height: 14px !important;
+  flex: 0 0 1px !important;
+  background: rgba(255,255,255,.16) !important;
+  margin: 0 2px !important;
+}
+
+.titlebar-brand small {
+  display: inline-block !important;
+  color: #9da497 !important;
+  font-family: "DM Sans", system-ui, sans-serif !important;
+  font-size: 10px !important;
+  line-height: 1 !important;
+  font-weight: 500 !important;
+}
+
+.window-controls {
+  height: 38px !important;
+  flex: 0 0 auto !important;
+  display: flex !important;
+  align-items: stretch !important;
+  margin-left: auto !important;
+  -webkit-app-region: no-drag !important;
+}
+
+.window-control {
+  width: 44px !important;
+  height: 38px !important;
+  min-width: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  color: #bfc4b9 !important;
+  cursor: default !important;
+  -webkit-app-region: no-drag !important;
+  transition: background .14s ease, color .14s ease !important;
+}
+
+.window-control:hover {
+  background: rgba(255,255,255,.09) !important;
+  color: #fff !important;
+}
+
+.window-control.close:hover {
+  background: #c74742 !important;
+  color: #fff !important;
+}
+
+.window-control svg {
+  display: block !important;
+  width: 14px !important;
+  height: 14px !important;
+  stroke-width: 1.7 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .window-control { transition: none !important; }
+}
